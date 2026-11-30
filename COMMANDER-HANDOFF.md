@@ -43,3 +43,12 @@ Before saying those features are done, locate their saved source and receipts or
 A previous connected-computer preflight was specifically declined. This instruction update does not establish permission to retry that same declined action elsewhere. Continue independent repository work. Real host qualification, live account consent, protected signing custody, deployment and original full acceptance require their own evidence and permitted execution paths.
 
 No application feature, production release or original acceptance parent is marked completed by saving this operating brief. The completed scope of this update is standing-instruction persistence and startup continuity. Record each actual source change and verification in the product's existing handoff as application work proceeds.
+
+
+## Owner-directed release-first / hosting transition — 2026-11-30
+
+Read [Release First v2.0](https://github.com/tdmboyd-dev/MGR-CREATE-Os/blob/main/MGR-Beast-Pack/RELEASE-FIRST.md) before earlier scope-expansion rules. Preserve all product requirements, existing work orders, history and evidence; recover, reuse, run, repair, verify and deliver the bounded active release. Fix actual startup/deployment blockers, keep future ideas separate, and record owner-accessible proof and exact next action in the existing handoff.
+
+Vercel is no longer the default for MGR releases. Confirm this repository's actual deployment mapping, inventory provider-specific dependencies and known-good deployment, stage a portable authorized host or managed alternative, test clean build, auth/data, jobs, security, TLS, monitoring, backup/restore and rollback. No DNS change, destructive operation, secret transfer, new recurring cost or production cutover without proper authorization. Candidate Vercel worker project mapping needs confirmation; no production record returned. Preserve Trilogy work orders. Establish an authorized isolated Docker execution host and prove one actual source-to-test-to-review job.
+
+This is documentation only, not migration or runtime proof. Do not create a competing work order.
